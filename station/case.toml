@@ -1,0 +1,8 @@
+[coverage]
+command = ["python", "station.py"]
+result = "coverage.json"
+field = "fraction"
+type = "number"
+unit = "fraction"
+abs_tol = 1e-9
+methods = "methods.md"

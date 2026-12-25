@@ -1,0 +1,41 @@
+{
+  "python": "3.12.16",
+  "numpy": "2.3.5",
+  "pandas": "3.0.0",
+  "stations": {
+    "default": {
+      "counts": {
+        "A": 2,
+        "B": 1
+      },
+      "coverage": 1.0,
+      "record_count_check": true
+    },
+    "candidate": {
+      "counts": {
+        "A": 2,
+        "B": 1,
+        "C": 0
+      },
+      "coverage": 0.6666666666666666,
+      "record_count_check": true
+    },
+    "reference": 0.6666666666666666
+  },
+  "coordinate": {
+    "default": {
+      "result_type": "float32",
+      "coordinate_m": 500000.0,
+      "retained_cm": 0.0,
+      "finite_check": true
+    },
+    "candidate": {
+      "result_type": "float",
+      "coordinate_m": 500000.01,
+      "retained_cm": 1.0000000009313226,
+      "finite_check": true
+    },
+    "reference_cm": 1.0
+  },
+  "warning_types": []
+}
